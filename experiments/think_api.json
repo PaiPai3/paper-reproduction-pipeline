@@ -1,0 +1,46 @@
+{
+  "id": "think_api",
+  "paper": "thinkless",
+  "claim": "Think Less 的 Direct 与 CoT 对照",
+  "source": "使用作者的两种前缀、指令包装及代码提取逻辑，两组均限制 512 Token。",
+  "method": "mixed_chat",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "api_qwen36"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "cot"
+  ],
+  "options": {
+    "tasks": [
+      26,
+      30,
+      57,
+      61,
+      81,
+      107,
+      112,
+      125,
+      128,
+      131,
+      140,
+      142,
+      146,
+      150,
+      153,
+      159
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "原 Qwen2.5-Coder-1.5B-Instruct 对照 API Qwen3.6-35B-A3B，使用固定 16 题、统一题面拼接及本地停止规则。规模和专用训练不同。"
+  }
+}

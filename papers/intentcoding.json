@@ -1,0 +1,10 @@
+{
+  "id": "intentcoding",
+  "title": "IntentCoding: Amplifying User Intent in Code Generation",
+  "doi": "10.18653/v1/2026.findings-acl.1662",
+  "repository": "https://github.com/fangz-cs/IntentCoding",
+  "commit": "afd48ac522720a559abeb27b67748041f0e66c75",
+  "venue": "Findings of ACL 2026",
+  "arxiv": null,
+  "exclusion": null
+}

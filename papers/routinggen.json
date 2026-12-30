@@ -1,0 +1,10 @@
+{
+  "id": "routinggen",
+  "title": "Intention Chain-of-Thought Prompting with Dynamic Routing for Code Generation",
+  "doi": "10.1609/aaai.v40i1.37030",
+  "repository": "https://github.com/Guai001/RoutingGen",
+  "commit": "ca8c622f26f0f6359257b9bfc014b2a2555ef5fc",
+  "venue": "AAAI 2026",
+  "arxiv": "2512.14048",
+  "exclusion": null
+}

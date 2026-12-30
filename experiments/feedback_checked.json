@@ -1,0 +1,46 @@
+{
+  "id": "feedback_checked",
+  "paper": "feedback",
+  "claim": "相同核验题上的一次公开示例修订",
+  "source": "Feedback Over Form 作者提示和公开示例修订，与 howmany_holdout 共用任务、模型和评分器。",
+  "method": "one_review",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "public_feedback"
+  ],
+  "options": {
+    "tasks": [
+      6,
+      7,
+      15,
+      21,
+      28,
+      36,
+      40,
+      42,
+      44,
+      45,
+      35,
+      53,
+      58,
+      60,
+      64,
+      100
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "在 feedback_holdout 基础上，参考解核查发现 47 题示例错误，按相同种子抽样的第 17 题（35）原位替补。仅用公开示例、替代模型和简化报错，属于事后敏感性分析。"
+  }
+}

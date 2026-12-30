@@ -1,0 +1,11 @@
+{
+  "id": "dycoder",
+  "title": "Effective and Efficient Context Retrieval via Partial Dependency Graph for Repository-Level Code Generation",
+  "doi": null,
+  "arxiv": "2608.01927",
+  "artifact_doi": "10.5281/zenodo.19235859",
+  "repository": "https://github.com/ZJU-CTAG/DyCoder",
+  "commit": "eabb395a602ea1f18d34756028478b88fa643558",
+  "archive_sha256": "ac216f1f9b2016055de7912367dfd9e3fdc8c43cdfdaa6aef789511c4278f131",
+  "exclusion": null
+}

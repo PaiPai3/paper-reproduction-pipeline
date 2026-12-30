@@ -1,0 +1,2 @@
+# Python 3.11+. The API adapter itself uses the standard library.
+PyYAML>=6.0,<7

@@ -1,0 +1,46 @@
+{
+  "id": "feedback_holdout",
+  "paper": "feedback",
+  "claim": "相同留出题上的一次公开示例修订",
+  "source": "Feedback Over Form 作者提示和公开示例修订，与 howmany_holdout 共用任务、模型和评分器。",
+  "method": "one_review",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "public_feedback"
+  ],
+  "options": {
+    "tasks": [
+      6,
+      7,
+      15,
+      21,
+      28,
+      36,
+      40,
+      42,
+      44,
+      45,
+      47,
+      53,
+      58,
+      60,
+      64,
+      100
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "采用公开样例和最后一行错误提示，未使用隐藏测试反馈、三轮迭代、拓扑搜索或原模型配置。"
+  }
+}

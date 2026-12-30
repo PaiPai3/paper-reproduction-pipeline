@@ -1,0 +1,34 @@
+{
+  "id": "maven_live",
+  "paper": "mavencoder",
+  "claim": "MavenCoder 固定 easy 分支中新生成规划对代码实现的影响",
+  "source": "两组调用作者相同的实现与提取函数。方法组先用同一生成器根据公开题面新生成规划，限 160 Token，两组实现均限 256 Token。固定 easy 路径，未执行难度评估、反思、规划树、验证与调试。",
+  "method": "prompt_chain",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "easy_plan"
+  ],
+  "options": {
+    "tasks": [
+      26,
+      30,
+      57,
+      61
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "仅测试作者局部规划和实现提示。原规划使用温度 0.8 与 top-p 0.95，本试点采用本地贪心解码及缩小的 HumanEval 题集，未做原模型校准。"
+  }
+}

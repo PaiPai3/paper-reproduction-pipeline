@@ -1,0 +1,10 @@
+{
+  "id": "ifmap",
+  "title": "IF-MAP: Influence-Function-Inspired Agent Prioritization in Multi-Agent Systems",
+  "doi": "10.48550/arXiv.2610.24383",
+  "repository": "https://github.com/s1412/IF-MAS",
+  "commit": "50bfd3e6f9db27f814b90c14d678231b37ecea35",
+  "venue": "arXiv 2026",
+  "arxiv": "2610.24383",
+  "exclusion": null
+}

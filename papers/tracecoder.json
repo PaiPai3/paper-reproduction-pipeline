@@ -1,0 +1,10 @@
+{
+  "id": "tracecoder",
+  "title": "TraceCoder: A Trace-Driven Multi-Agent Framework for Automated Debugging of LLM-Generated Code",
+  "doi": "10.1145/3744916.3773187",
+  "repository": "https://github.com/CSMA-Research-Group/TraceCoder",
+  "commit": "a1c6ee3809842898d790b7e50512dfbc9554d548",
+  "venue": "ICSE 2026",
+  "arxiv": "2602.06875",
+  "exclusion": null
+}

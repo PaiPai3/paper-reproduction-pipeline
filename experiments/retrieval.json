@@ -1,0 +1,15 @@
+{
+  "id": "retrieval",
+  "paper": "dycoder",
+  "claim": "同文件依赖检索，BM25 前十与图分支优先再补足十个函数",
+  "source": "算法 1 的本地缩小版，参照 DyCoder复现/results/run-retrieval.json",
+  "method": "dycoder_search",
+  "benchmark": "fs_path",
+  "arms": ["bm25", "graph_first_10"],
+  "models": ["coder", "qwen3"],
+  "roles": ["retriever"],
+  "repeats": 1,
+  "retries": 1,
+  "evaluator": "function-recall-v1",
+  "calibration": {"expected_pct": [56.25, 75.0], "tolerance_pp": 0.0, "n": 8}
+}

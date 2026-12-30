@@ -1,0 +1,26 @@
+{
+  "benchmark": "humaneval",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "repeats": 1,
+  "retries": 0,
+  "evaluator": "isolated-python312-v1",
+  "roles": [
+    "generator"
+  ],
+  "id": "mavencoder",
+  "paper": "mavencoder",
+  "claim": "MavenCoder 的固定规划对两款本地生成器的影响",
+  "source": "将作者 GPT-4o-mini 的最终规划固定，仅切换代码生成器。16 题，未重跑规划树与修复循环。",
+  "method": "transfer",
+  "arms": [
+    "without_plan",
+    "with_plan"
+  ],
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "固定规划迁移为附加实验，原文没有该对照。主表的作者代码复测见三篇复现报告。"
+  }
+}

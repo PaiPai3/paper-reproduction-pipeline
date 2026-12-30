@@ -1,0 +1,34 @@
+{
+  "id": "solid_live",
+  "paper": "solidcoder",
+  "method": "prompt_chain",
+  "benchmark": "humaneval",
+  "roles": [
+    "generator"
+  ],
+  "options": {
+    "tasks": [
+      26,
+      30,
+      57,
+      61
+    ]
+  },
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "arms": [
+    "direct",
+    "shift_left"
+  ],
+  "repeats": 1,
+  "retries": 0,
+  "evaluator": "he-prompt-3s-v1",
+  "claim": "SolidCoder 局部试验，直接生成与边界规划后生成",
+  "source": "固定提交的 Direct 提示和 SolidCoder 的 Shift-left 规划、计划整理、代码生成提示与作者解析函数。方法组多一次规划调用，未运行模拟、修复、执行反馈和其他组件。",
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "使用本地模型及四道 HumanEval 题，Direct 对照与两轮规划是新增局部比较，不能估计完整 SolidCoder 相对 CodeSIM 的收益。"
+  }
+}

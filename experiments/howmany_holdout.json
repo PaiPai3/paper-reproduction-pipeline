@@ -1,0 +1,46 @@
+{
+  "id": "howmany_holdout",
+  "paper": "howmany",
+  "claim": "排除调试题后，公开示例反馈能否改善独立测试通过率",
+  "source": "https://arxiv.org/abs/2604.10508",
+  "method": "iterative_review",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "repair4"
+  ],
+  "options": {
+    "tasks": [
+      6,
+      7,
+      15,
+      21,
+      28,
+      36,
+      40,
+      42,
+      44,
+      45,
+      47,
+      53,
+      58,
+      60,
+      64,
+      100
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "作者用评分测试反馈。限定公开示例可解析的 67 题，排除调试四题后用 Random(2026) 抽 16 题。替代模型、简化错误信息、256 token/轮。"
+  }
+}

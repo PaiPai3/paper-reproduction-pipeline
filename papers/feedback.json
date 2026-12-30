@@ -1,0 +1,10 @@
+{
+  "id": "feedback",
+  "title": "Feedback Over Form: Why Execution Feedback Matters More Than Pipeline Topology in 1-3B Code Generation",
+  "doi": "10.48550/arXiv.2604.21950",
+  "repository": "https://github.com/L3G/feedback-over-form",
+  "commit": "bb7da36f222cfcab0fa2009139a7378d551ba740",
+  "venue": "arXiv 2026",
+  "arxiv": "2604.21950",
+  "exclusion": null
+}

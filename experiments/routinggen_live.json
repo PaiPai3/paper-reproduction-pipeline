@@ -1,0 +1,37 @@
+{
+  "id": "routinggen_live",
+  "paper": "routinggen",
+  "benchmark": "humaneval",
+  "method": "author_functions",
+  "claim": "RoutingGen 在固定本地分类器下的生成试验",
+  "source": "沿用固定样本的前四题。Qwen3-1.7B 关闭思考进行分类。两款生成器分别执行作者 Fewshot 和 RoutingGen 函数，每题每组 2 个样本。",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "router",
+    "generator"
+  ],
+  "arms": [
+    "fewshot",
+    "routing"
+  ],
+  "repeats": 2,
+  "retries": 0,
+  "evaluator": "he-prompt-3s-v1",
+  "options": {
+    "router": "qwen3",
+    "tasks": [
+      26,
+      30,
+      57,
+      61
+    ],
+    "forced_labels": null
+  },
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "路由和生成权重、题数、采样数和分题种子与原文有差异。"
+  }
+}

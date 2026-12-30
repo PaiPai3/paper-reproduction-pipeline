@@ -1,0 +1,27 @@
+{
+  "benchmark": "humaneval",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "repeats": 1,
+  "retries": 0,
+  "evaluator": "isolated-python312-v1",
+  "roles": [
+    "router",
+    "generator"
+  ],
+  "id": "routinggen",
+  "paper": "routinggen",
+  "claim": "RoutingGen 的动态路由和 Fewshot 直接生成",
+  "source": "复用作者 Qwen 模板，在固定 16 道 HumanEval 题上单次贪心生成，路由器与生成器同步换模。",
+  "method": "routing",
+  "arms": [
+    "fewshot",
+    "routing"
+  ],
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "原文使用其他尺寸模型和多次采样。此处仅检查本地模型的路由与生成。"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "feedback_live",
+  "paper": "feedback",
+  "claim": "Feedback Over Form 公开样例执行反馈",
+  "source": "同一初稿在断网容器中运行题面公开示例，仅在失败时用作者的错误反馈模板修订一次。",
+  "method": "one_review",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "public_feedback"
+  ],
+  "options": {
+    "tasks": [
+      26,
+      30,
+      57,
+      61
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "采用公开样例和最后一行错误提示，未使用隐藏测试反馈、三轮迭代、拓扑搜索或原模型配置。"
+  }
+}

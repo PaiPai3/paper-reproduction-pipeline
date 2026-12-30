@@ -1,0 +1,34 @@
+{
+  "id": "story_live",
+  "paper": "storycoder",
+  "claim": "StoryCoder 题面重述试验",
+  "source": "对照使用原始题面。方法组使用作者指令改写题面，保留函数签名，改写和代码分别最多 384 和 256 Token。",
+  "method": "prompt_chain",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "story"
+  ],
+  "options": {
+    "tasks": [
+      26,
+      30,
+      57,
+      61
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "本地两款小模型各自改写并求解。仅一次贪心解码，未对齐作者改写模型、采样次数与评测规模。"
+  }
+}

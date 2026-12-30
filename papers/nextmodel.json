@@ -1,0 +1,10 @@
+{
+  "id": "nextmodel",
+  "title": "What Survives the Next Model? Benchmarking LLM-Based Techniques Against Single-Prompts",
+  "doi": "10.48550/arXiv.2609.00468",
+  "repository": "https://github.com/less-lab-uva/What-Survives-the-Next-Model",
+  "commit": "3c0b07794b1e4be7573f8ba12d7b13525fa3bd5a",
+  "venue": "arXiv 2026",
+  "arxiv": "2609.00468",
+  "exclusion": "相关调研，保留作对照和文献索引，不计为独立的方法复现。"
+}

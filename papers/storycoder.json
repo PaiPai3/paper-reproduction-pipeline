@@ -1,0 +1,10 @@
+{
+  "id": "storycoder",
+  "title": "StoryCoder: Narrative Reformulation for Structured Reasoning in LLM Code Generation",
+  "doi": "10.18653/v1/2026.acl-long.872",
+  "repository": "https://github.com/gu-ni/StoryCoder",
+  "commit": "a5998e5563daf351a9c0dfec7bdead12f61e8078",
+  "venue": "ACL 2026",
+  "arxiv": "2604.14631",
+  "exclusion": null
+}

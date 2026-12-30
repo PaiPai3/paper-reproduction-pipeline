@@ -1,0 +1,10 @@
+{
+  "id": "thinkless",
+  "title": "Think Less, Code Better: Probing When Chain-of-Thought Hurts and How to Route Around It",
+  "doi": "10.18653/v1/2026.acl-srw.13",
+  "repository": "https://github.com/rajarshighoshal/cot-llm-probing",
+  "commit": "06ccb46811fce414182e8865804bd6777a061573",
+  "venue": "ACL SRW 2026",
+  "arxiv": null,
+  "exclusion": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "codereval",
+  "paper": "dycoder",
+  "claim": "去多跳与双路检索在 CoderEval 子集上的生成通过率",
+  "source": "本地夜间复现，使用上游替代测试，非官方评分",
+  "method": "historical",
+  "benchmark": "CoderEval",
+  "arms": [
+    "no_hop",
+    "full"
+  ],
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "retriever",
+    "generator"
+  ],
+  "repeats": 1,
+  "retries": 0,
+  "evaluator": "local-pytest-v1",
+  "calibration": {
+    "expected_pct": [
+      28.57143,
+      28.57143
+    ],
+    "tolerance_pp": 0.001,
+    "n": 21
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "doc2feat_verified",
+    "evidence": "历史提交回放，不控制两个框架的其他差异和推理预算",
+    "adapter": "doc2feat",
+    "metric": "resolved",
+    "arms": ["agentless", "openhands"],
+    "tasks": 114,
+    "eligible": 114,
+    "models": {
+      "deepseek_v3_0324": ["N1", "N6"],
+      "gpt_4o_2024_11_20": ["N3", "N7"],
+      "qwen3_235b_a22b": ["N4", "N8"]
+    },
+    "hashes": {
+      "tasks": "0d74fa9977d0f568c6f158820048cb492fad4aca79383abbe47d7d1764fccbb5",
+      "cohort": "45c4118c85cf5b32c46924eb811a2abab98220a69b3ee694d8cef84b8e86c32d",
+      "index": "c94c55334413b160269ba6ffc983ef99d26709c2a994de686208ddf4b2a01c16"
+    }
+  },
+  {
+    "id": "dycoder_fs_path",
+    "evidence": "本地缩小版的事后检索对照，仅比较等数量函数的依赖召回",
+    "adapter": "dycoder",
+    "metric": "macro_recall",
+    "arms": ["bm25", "graph_first_10"],
+    "tasks": 15,
+    "eligible": 8,
+    "models": {"Qwen2.5-Coder-1.5B-Instruct": "run"},
+    "hashes": {"run": "772ab4ff67d3f2c1c1603f7e8115e2ae88ce8326e56ebff6b71243a15695ec4c"}
+  }
+]

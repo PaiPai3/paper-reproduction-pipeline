@@ -1,0 +1,46 @@
+{
+  "id": "howmany_api",
+  "paper": "howmany",
+  "claim": "排除调试题后，公开示例反馈能否改善独立测试通过率",
+  "source": "https://arxiv.org/abs/2604.10508",
+  "method": "mixed_chat",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "qwen3",
+    "api_qwen36"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "repair4"
+  ],
+  "options": {
+    "tasks": [
+      6,
+      7,
+      15,
+      21,
+      28,
+      36,
+      40,
+      42,
+      44,
+      45,
+      35,
+      53,
+      58,
+      60,
+      64,
+      100
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "用 Qwen3-1.7B 替代作者 Qwen3-32B，对照 API Qwen3.6-35B-A3B。只用 16 题的公开示例，最多四轮，每轮 256 token。"
+  }
+}

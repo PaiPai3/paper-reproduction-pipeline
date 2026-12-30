@@ -1,0 +1,34 @@
+{
+  "id": "pair_live",
+  "paper": "paircoder",
+  "claim": "PairCoder 一轮审阅",
+  "source": "固定同一初稿，Navigator 审阅后仅在未返回 NOERROR 时修订。使用作者的角色与审阅、修订提示。",
+  "method": "one_review",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "pair_review"
+  ],
+  "options": {
+    "tasks": [
+      26,
+      30,
+      57,
+      61
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "同模型分角色，角色指令放入系统消息，保留原始生成的引号，最多修订一轮，不轮换角色。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "benchmark": "humaneval",
+  "models": [
+    "gpt-oss-120b",
+    "grok-4.1-fast"
+  ],
+  "repeats": 1,
+  "retries": 0,
+  "evaluator": "isolated-python312-v1",
+  "roles": [
+    "generator"
+  ],
+  "id": "solidcoder",
+  "paper": "solidcoder",
+  "claim": "SolidCoder 与 CodeSIM 在 HumanEval 上的逐题复测",
+  "source": "表 2，作者 Run-1 的最终代码。两款模型来自不同厂商，未重新调用作者模型。",
+  "method": "module",
+  "arms": [
+    "CodeSIM",
+    "SolidCoder"
+  ],
+  "calibration": {
+    "expected_pct": [
+      98.2,
+      98.2
+    ],
+    "tolerance_pp": 0.05,
+    "n": 164
+  }
+}

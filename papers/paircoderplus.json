@@ -1,0 +1,10 @@
+{
+  "id": "paircoderplus",
+  "title": "PairCoder++: Pair Programming as a Universal Paradigm for Verified Code-Driven Multimodal and Structured-Artifact Generation",
+  "doi": "10.48550/arXiv.2607.01883",
+  "repository": "https://github.com/yisuanwang/PairCoder",
+  "commit": "5e7a33a83862d123c2048fcefd815b4b4feb056d",
+  "venue": "arXiv 2026",
+  "arxiv": "2607.01883",
+  "exclusion": null
+}

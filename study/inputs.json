@@ -1,0 +1,24 @@
+{
+  "solidcoder": {
+    "module_gpt-oss-120b_CodeSIM.json": "ed1250d6c9a6b33b304125c576abe97ee2112dbc54254d5dd9cc069f811d7988",
+    "module_gpt-oss-120b_SolidCoder.json": "27e830d7aa31ac2b6392c902d6b0bc7625aa2b486061ddda6d02c3b7f27894ee",
+    "module_grok-4.1-fast_CodeSIM.json": "24fdebb51eff881b6e92cba95c638e1c8d28f34b3e03ad5489a3712354702174",
+    "module_grok-4.1-fast_SolidCoder.json": "30d3ec560a6069c12dd3ded04ee8666a7c4871abc83561fd1b0f340eaddf9d94"
+  },
+  "routinggen": {
+    "routing_coder_fewshot.json": "b0e2d549e0d0bb02b0123c4f7141367dca0ca8cbc36fee7aa053bc3cb098476e",
+    "routing_coder_routing.json": "8228b37fcd9291874e0f0e6ec2aafe4afc6ff11c837b0d713d26f9c9f3bfb160",
+    "routing_qwen3_fewshot.json": "55fee07599cea11e47cfd1d61af3a42a2f01809e72decc3172574f926d638ca1",
+    "routing_qwen3_routing.json": "35434569e8b5d91c9435b892ac43ea69f4076d5d370f686997800e9db323f263",
+    "coder/routing.json": "890564918e34d658efba68952acfbe69e083185fab4377ee22d4bf2aa508ccd0",
+    "qwen3/routing.json": "61b1ec9ce157042ea8152d497f280d4c2cfb3596a5798b769a2287b515c4d2c4"
+  },
+  "mavencoder": {
+    "transfer_coder_without_plan.json": "b12957276ab2d91b8b271388115b2b4678a1d24d0ef99d767bace6d2bd61aa18",
+    "transfer_coder_with_plan.json": "4519f5cfeccbf667fd130bbbfff6cde5065f40536c6fea5b964448437a7e4c12",
+    "transfer_qwen3_without_plan.json": "ee79794a87b849762e663b62b834a46ee6922d5f34db75a3edba0cfde85f7f0f",
+    "transfer_qwen3_with_plan.json": "c85ef294bdd7e3fa800462e3a11311c6ecd99f334f10fc7b3e42ec6216397ea4",
+    "coder/transfer.json": "36401829ccb634b455ccfc0321c207e55fdd1a5ef9ef2bcd29e7c0cfe6731c63",
+    "qwen3/transfer.json": "fe208729aabd64075c10a5640bd3be44b423f353556aacd77a9108f3b5fe9c72"
+  }
+}

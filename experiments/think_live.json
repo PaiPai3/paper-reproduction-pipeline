@@ -1,0 +1,34 @@
+{
+  "id": "think_live",
+  "paper": "thinkless",
+  "claim": "Think Less 的 Direct 与 CoT 对照",
+  "source": "使用作者的两种前缀、指令包装及代码提取逻辑，两组均限制 512 Token。",
+  "method": "prompt_chain",
+  "benchmark": "humaneval",
+  "evaluator": "he-prompt-3s-v1",
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "generator"
+  ],
+  "arms": [
+    "direct",
+    "cot"
+  ],
+  "options": {
+    "tasks": [
+      26,
+      30,
+      57,
+      61
+    ]
+  },
+  "repeats": 1,
+  "retries": 0,
+  "calibration": {
+    "mode": "exploratory",
+    "reason": "仅两款本地指令模型和四题。沿用本地生成停止规则和统一题面拼接评分，未训练风格选择器。"
+  }
+}

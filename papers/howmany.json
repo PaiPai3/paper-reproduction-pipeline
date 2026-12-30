@@ -1,0 +1,10 @@
+{
+  "id": "howmany",
+  "title": "How Many Tries Does It Take? Iterative Self-Repair in LLM Code Generation Across Model Scales and Benchmarks",
+  "doi": "10.48550/arXiv.2604.10508",
+  "repository": "https://github.com/Johin2/iterative-code-repair",
+  "commit": "d290a6b78389cec4f45ef3d557d41d44a3494dd9",
+  "venue": "arXiv 2026",
+  "arxiv": "2604.10508",
+  "exclusion": null
+}

@@ -1,0 +1,126 @@
+{
+  "paper": "paircoderplus",
+  "source": "https://arxiv.org/html/2607.01883v1#S4.T1",
+  "table": 1,
+  "metric": "pass@1",
+  "thinking": false,
+  "commit": "5e7a33a83862d123c2048fcefd815b4b4feb056d",
+  "evidence": "published_aggregate",
+  "models": [
+    "doubao-1.5-lite",
+    "doubao-seed-2.0-mini",
+    "deepseek-v3.2",
+    "deepseek-v4-flash"
+  ],
+  "model_sources": [
+    "https://docs.volcengine.com/docs/vector-database-vikingdb/model-deprecation-and-sunset-policy?lang=zh",
+    "https://seed.bytedance.com/en/seed2",
+    "https://api-docs.deepseek.com/news/news251201/",
+    "https://api-docs.deepseek.com/news/news260424/"
+  ],
+  "arms": [
+    "single",
+    "paircoder"
+  ],
+  "rows": [
+    [
+      "LiveCodeBench",
+      0.5,
+      0.533,
+      0.825,
+      0.867,
+      0.95,
+      0.908,
+      0.933,
+      0.975
+    ],
+    [
+      "BigCodeBench",
+      0.35,
+      0.317,
+      0.408,
+      0.392,
+      0.467,
+      0.45,
+      0.417,
+      0.425
+    ],
+    [
+      "DS-1000",
+      0.075,
+      0.075,
+      0.1,
+      0.085,
+      0.155,
+      0.08,
+      0.17,
+      0.11
+    ],
+    [
+      "HumanEval-X C++",
+      0.183,
+      0.22,
+      0.427,
+      0.421,
+      0.463,
+      0.451,
+      0.561,
+      0.598
+    ],
+    [
+      "HumanEval-X Java",
+      0.25,
+      0.256,
+      0.335,
+      0.335,
+      0.5,
+      0.463,
+      0.494,
+      0.463
+    ],
+    [
+      "HumanEval-X JS",
+      0.256,
+      0.25,
+      0.293,
+      0.305,
+      0.463,
+      0.482,
+      0.317,
+      0.366
+    ],
+    [
+      "WebApp1K",
+      0.013,
+      0.013,
+      0.525,
+      0.75,
+      0.575,
+      0.75,
+      0.65,
+      0.675
+    ],
+    [
+      "VerilogEval",
+      0.429,
+      0.436,
+      0.647,
+      0.699,
+      0.596,
+      0.724,
+      0.692,
+      0.705
+    ],
+    [
+      "RTLLM",
+      0.36,
+      0.3,
+      0.5,
+      0.48,
+      0.56,
+      0.64,
+      0.56,
+      0.52
+    ]
+  ]
+}

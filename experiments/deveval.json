@@ -1,0 +1,31 @@
+{
+  "id": "deveval",
+  "paper": "dycoder",
+  "claim": "去多跳与双路检索在 DevEval 子集上的生成通过率",
+  "source": "本地夜间复现，非原论文实验模型，按上游测试节点记录",
+  "method": "historical",
+  "benchmark": "DevEval",
+  "arms": [
+    "no_hop",
+    "full"
+  ],
+  "models": [
+    "coder",
+    "qwen3"
+  ],
+  "roles": [
+    "retriever",
+    "generator"
+  ],
+  "repeats": 1,
+  "retries": 0,
+  "evaluator": "local-pytest-v1",
+  "calibration": {
+    "expected_pct": [
+      12.07547,
+      12.07547
+    ],
+    "tolerance_pp": 0.001,
+    "n": 265
+  }
+}

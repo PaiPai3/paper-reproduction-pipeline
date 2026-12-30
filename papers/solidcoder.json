@@ -1,0 +1,10 @@
+{
+  "id": "solidcoder",
+  "title": "SolidCoder: Bridging the Mental-Reality Gap in LLM Code Generation through Concrete Execution",
+  "doi": "10.18653/v1/2026.findings-acl.361",
+  "repository": "https://github.com/10kH/SolidCoder",
+  "commit": "aa1e9898017a44aaef5b45b0b2937d404d6f19ae",
+  "venue": "Findings of ACL 2026",
+  "arxiv": "2604.19825",
+  "exclusion": null
+}

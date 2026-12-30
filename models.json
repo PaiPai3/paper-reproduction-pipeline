@@ -1,0 +1,16 @@
+{
+  "api_qwen36": {"name": "Qwen3.6-35B-A3B", "provider": "chat"},
+  "api_ds41": {"name": "Deepseek-V4.1-Flash1017", "provider": "chat"},
+  "gpt-oss-120b": {"name": "GPT-OSS-120B", "source": "SolidCoder Run-1"},
+  "grok-4.1-fast": {"name": "Grok-4.1-Fast", "source": "SolidCoder Run-1"},
+  "coder": {
+    "name": "Qwen2.5-Coder-1.5B-Instruct",
+    "manifest": "ms.json",
+    "sha256": "46bd942072ce10b7e884861379e35acdfaaf2b4a6fee4ff58154e9a78a22bea1"
+  },
+  "qwen3": {
+    "name": "Qwen3-1.7B",
+    "manifest": "core/qwen3.json",
+    "sha256": "d45b7cc065426196bc925ccf2d2d95cdb04c660c2541168efbab5ee6f453342c"
+  }
+}

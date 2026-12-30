@@ -1,0 +1,10 @@
+{
+  "id": "ssd",
+  "title": "Embarrassingly Simple Self-Distillation Improves Code Generation",
+  "doi": "10.48550/arXiv.2604.01193",
+  "repository": "https://github.com/apple-aiml-research/ml-ssd",
+  "commit": "2637d2021f1bc523385b48a1f88ea9aa4812b0a9",
+  "venue": "arXiv 2026",
+  "arxiv": "2604.01193",
+  "exclusion": null
+}

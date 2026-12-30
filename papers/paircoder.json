@@ -1,0 +1,10 @@
+{
+  "id": "paircoder",
+  "title": "PairCoder: Pair Programming-Inspired Two-Agent Collaboration for Code Generation",
+  "doi": "10.18653/v1/2026.findings-acl.149",
+  "repository": "https://github.com/yisuanwang/PairCoder",
+  "commit": "ccd6e8e00dd510e4d84f2a072e1541cf4d55589f",
+  "venue": "Findings of ACL 2026",
+  "arxiv": null,
+  "exclusion": null
+}
