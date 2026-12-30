@@ -38,7 +38,7 @@ def extract(text, task):
     return "\n" + validate_sources()["extract_code"](text, task["entry_point"], task["prompt"])
 
 
-def revise(tasks, answers, ask):
+def revise(tasks, answers, ask, executor=None):
     current = list(answers)
     history = [start(t) for t in tasks]
     feedback = [[] for t in tasks]
@@ -50,7 +50,7 @@ def revise(tasks, answers, ask):
             source = task["prompt"] + extract(current[i], task) + "\n" + "\n".join(examples(task))
             programs.append("exec(" + repr(source) + ", {})")
         failed = []
-        for i, outcome in zip(pending, execute(programs, 3)):
+        for i, outcome in zip(pending, (executor or execute)(programs, 3)):
             feedback[i].append(outcome)
             if outcome != "pass":
                 failed.append(i)

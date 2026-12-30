@@ -3,6 +3,7 @@ import hashlib
 import ast
 import json
 import logging
+import os
 import re
 import subprocess
 import sys
@@ -13,6 +14,9 @@ from .data import DATA, SAMPLE, SOLID, blob, human
 
 MAVEN = "8ed65e03614fbb87192602cb16aab48e9fd8a821"
 IMAGE = "sha256:dd99131cfadb6e6cf84813573ea834b906a1ed7d70c77020fb05d23e324ee640"
+IMAGE = os.environ.get("REPRO_JUDGE_IMAGE", IMAGE)
+if not re.fullmatch(r"sha256:[a-f0-9]{64}", IMAGE):
+    raise ValueError("REPRO_JUDGE_IMAGE 必须是固定的本地镜像 ID")
 # 每项在新子进程中运行。测试和模型输出都通过标准输入进入容器。
 BOOT = r"""
 import sys, subprocess, json, resource
@@ -29,12 +33,15 @@ for program in json.load(sys.stdin):
 """
 
 
-def execute(programs, seconds=6):
+def execute(programs, seconds=6, *, cpu=1, memory=768, native=False):
+    if cpu not in (1, 2, 4) or memory not in (512, 768, 1024, 2048, 4096):
+        raise ValueError("容器配额错误")
     boot = BOOT.replace("timeout=6,", f"timeout={int(seconds)},")
-    command = ["wsl.exe", "-d", "FeatureBenchLab", "--", "docker", "run", "--rm", "-i",
+    prefix = [] if native or sys.platform != "win32" else ["wsl.exe", "-d", "FeatureBenchLab", "--"]
+    command = prefix + ["docker", "run", "--rm", "-i",
                "--pull=never", "--network", "none", "--read-only", "--cap-drop", "ALL",
                "--security-opt", "no-new-privileges", "--tmpfs", "/tmp:rw,noexec,size=64m",
-               "--user", "65534:65534", "--pids-limit", "48", "--memory", "768m", "--cpus", "1",
+               "--user", "65534:65534", "--pids-limit", "48", "--memory", f"{memory}m", "--cpus", str(cpu),
                "--env", "OPENBLAS_NUM_THREADS=1", "--env", "HOME=/tmp",
                IMAGE, "python", "-B", "-P", "-c", boot]
     proc = subprocess.run(command, input=json.dumps(programs).encode(), capture_output=True,

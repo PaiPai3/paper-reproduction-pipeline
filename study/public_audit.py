@@ -7,7 +7,7 @@ from .data import human
 from .evaluate import BOOT, IMAGE, execute
 
 
-def validate(cases):
+def validate(cases, executor=None):
     programs, parsed, outcomes = [], [], {}
     for case in cases:
         task = {k: case[k] for k in ("task_id", "entry_point", "prompt")}
@@ -22,7 +22,7 @@ def validate(cases):
         programs.append("exec(" + repr(source) + ", {})")
     if programs:
         identity = [BOOT, IMAGE, 3, programs]
-        verdicts, _, _ = cached(ROOT / "runs/public_controls", identity, lambda: execute(programs, 3))
+        verdicts, _, _ = cached(ROOT / "runs/public_controls", identity, lambda: (executor or execute)(programs, 3))
         for tid, result in zip(parsed, verdicts, strict=True):
             outcomes[tid] = result
     return dict(dataset_digest=key(cases), evaluator=IMAGE, counts=dict(Counter(outcomes.values())),

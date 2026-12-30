@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>复现工作台 · Repro Lab</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg viewBox="0 0 36 36" width="36" height="36">
+          <path fill="#57e0c2" d="M1 9 18 0l17 9-17 9z" />
+          <path fill="#2bb49c" d="m1 15 17 9 17-9v6l-17 9-17-9z" />
+          <path fill="#24887d" d="m1 25 17 9 17-9v3l-17 8-17-8z" /></svg
+        >Repro Lab
+      </div>
+      <div class="navtitle">研究空间</div>
+      <nav id="nav"></nav>
+      <div class="asidefoot">
+        <b><span class="dot"></span> 本地工作区</b
+        ><small>Paper Reproduction Pipeline</small>
+      </div>
+    </aside>
+    <div class="shell">
+      <header>
+        <span>工作台 <i>/</i> <strong id="crumb"></strong></span
+        ><span id="online"></span>
+      </header>
+      <main id="main" aria-live="polite"><p>正在读取实验记录…</p></main>
+    </div>
+    <dialog id="modal"></dialog>
+    <output id="toast" role="status"></output>
+    <script src="/app.js"></script>
+  </body>
+</html>
